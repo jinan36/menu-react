@@ -1,0 +1,1 @@
+禁用 template 只用 tsx；禁用 div 只用 x- 开头的自定义标签；禁用 CSS 只用 tailwindcss；禁用 JS 只用 TypeScript；禁用 any 可以用 unknown；文件名全小写用 - 连接。

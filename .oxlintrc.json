@@ -1,0 +1,18 @@
+{
+  "plugins": [
+    "react",
+    "typescript"
+  ],
+  "ignorePatterns": [
+    "dist/**",
+    "node_modules/**"
+  ],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "perf": "warn"
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off"
+  }
+}
